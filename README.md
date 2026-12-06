@@ -2,7 +2,8 @@
 
 ![Mitchell Hashimoto's Goated Prompts](./goated-prompts.png)
 
-Canned [pi](https://pi.dev) GOATed prompt templates from one of my GOATs, Mitchell Hashimoto. 
+GOATed prompt templates from one of my GOATs, Mitchell Hashimoto.  
+This is kindof a joke but I do use these!
 
 ## Install
 
