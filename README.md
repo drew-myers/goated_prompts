@@ -12,7 +12,11 @@ Canned [pi](https://pi.dev) prompt templates inspired by Mitchell Hashimoto's "G
 ## Install
 
 ```bash
-pi install ~/dev/goated_prompts
+pi install git:github.com/drew-myers/goated_prompts
 ```
 
 Then run `/reload` in an active pi session.
+
+## Source
+
+![Mitchell Hashimoto's Goated Prompts](./goated-prompts.png)
