@@ -1,0 +1,13 @@
+{
+  "name": "goated-prompts",
+  "version": "0.1.0",
+  "description": "Canned pi prompt templates inspired by Mitchell Hashimoto's Goated Prompts",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "prompts": [
+      "./prompts/*.md"
+    ]
+  }
+}
