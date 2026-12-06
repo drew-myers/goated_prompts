@@ -1,0 +1,9 @@
+{
+  "name": "hashi",
+  "version": "0.1.0",
+  "description": "Canned prompts inspired by Mitchell Hashimoto's Goated Prompts",
+  "author": {
+    "name": "Drew Myers"
+  },
+  "repository": "https://github.com/drew-myers/goated_prompts"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "drew-myers-goated-prompts",
+  "metadata": {
+    "description": "Canned prompts inspired by Mitchell Hashimoto's Goated Prompts"
+  },
+  "owner": {
+    "name": "Drew Myers"
+  },
+  "plugins": [
+    {
+      "name": "hashi",
+      "source": "./",
+      "description": "Canned prompts inspired by Mitchell Hashimoto's Goated Prompts"
+    }
+  ]
+}
