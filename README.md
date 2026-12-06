@@ -7,6 +7,15 @@ This is kindof a joke but I do use these!
 
 ## Install
 
+### pi
+
 ```bash
 pi install git:github.com/drew-myers/goated_prompts
+```
+
+### Claude Code
+
+```bash
+claude plugin marketplace add drew-myers/goated_prompts
+claude plugin install hashi@drew-myers-goated-prompts
 ```
